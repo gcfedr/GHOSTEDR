@@ -1,4 +1,4 @@
-![Guilherme Costa Ferreira — Desenvolvedor web e cibersegurança](./banner-animado.webp)
+![Guilherme Costa Ferreira — Desenvolvedor web e cibersegurança](./altitude.webp)
 
 ## Sobre mim
 
